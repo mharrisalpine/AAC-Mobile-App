@@ -1,0 +1,116 @@
+
+@import url('https://use.typekit.net/veb7xhf.css');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-black: #090909;
+  --color-panel: #181412;
+  --color-panel-soft: #241d1a;
+  --color-ink: #f2ede6;
+  --color-ink-soft: #c9beb2;
+  --color-border: rgba(255, 255, 255, 0.12);
+  --color-red: #b32a2a;
+  --color-red-deep: #851b1b;
+  --color-mustard: #d1ab3d;
+  --color-mustard-deep: #ab8623;
+  color-scheme: dark;
+}
+
+html, body, #root {
+  min-height: 100%;
+}
+
+body {
+  background:
+    linear-gradient(180deg, rgba(8, 8, 8, 0.84), rgba(18, 15, 13, 0.9)),
+    radial-gradient(circle at top, rgba(209, 171, 61, 0.12), transparent 34%),
+    linear-gradient(180deg, rgba(0, 0, 0, 0.28), rgba(0, 0, 0, 0.5)),
+    url('/topography-background.jpg');
+  background-attachment: fixed;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  color: #f2ede6;
+  font-family: futura-pt, Futura, 'Futura PT', 'Century Gothic', 'Trebuchet MS', 'Gill Sans', ui-sans-serif, sans-serif;
+  letter-spacing: 0.02em;
+  margin: 0;
+  padding: 0;
+  overscroll-behavior-y: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: futura-pt-bold, futura-pt, Futura, 'Futura PT', 'Century Gothic', 'Trebuchet MS', 'Gill Sans', ui-sans-serif, sans-serif;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
+.card-gradient {
+  background:
+    linear-gradient(180deg, rgba(255, 249, 241, 0.96), rgba(246, 238, 228, 0.98)),
+    linear-gradient(135deg, #fffdf9 0%, #efe4d7 100%);
+  box-shadow: 0 22px 60px rgba(0, 0, 0, 0.18);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.glass-card {
+  background: rgba(255, 250, 244, 0.9);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.16);
+}
+
+.red-glow:hover {
+  box-shadow: 0 0 20px rgba(143, 21, 21, 0.18);
+}
+
+::selection {
+  background: rgba(248, 194, 53, 0.35);
+}
+
+.topo-lines {
+  background-color: #090909;
+  background-image:
+    linear-gradient(180deg, rgba(8, 8, 8, 0.82), rgba(18, 15, 13, 0.88)),
+    radial-gradient(circle at 15% 10%, rgba(209, 171, 61, 0.15), transparent 24%),
+    linear-gradient(180deg, rgba(0, 0, 0, 0.24), rgba(0, 0, 0, 0.45)),
+    url('/topography-background.jpg');
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.paper-panel {
+  background:
+    linear-gradient(180deg, rgba(255, 250, 243, 0.96), rgba(244, 236, 226, 0.98)),
+    linear-gradient(135deg, #fffdf9 0%, #efe4d7 100%);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  box-shadow: 0 24px 80px rgba(0, 0, 0, 0.18);
+}
+
+.content-scrim {
+  background:
+    linear-gradient(180deg, rgba(255, 250, 243, 0.78), rgba(242, 234, 223, 0.82)),
+    linear-gradient(135deg, rgba(255, 255, 255, 0.25), rgba(255, 255, 255, 0.08));
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  box-shadow: 0 18px 48px rgba(0, 0, 0, 0.16);
+  backdrop-filter: blur(14px);
+}
+
+.hero-break {
+  position: relative;
+}
+
+.hero-break::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -1px;
+  height: 28px;
+  background:
+    linear-gradient(135deg, transparent 0 46%, rgba(255, 251, 244, 1) 46% 54%, transparent 54% 100%);
+  opacity: 0.9;
+}

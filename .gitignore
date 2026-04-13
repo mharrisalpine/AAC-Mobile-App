@@ -1,0 +1,16 @@
+.DS_Store
+node_modules/
+dist/
+data/wordpress-sync-state.json
+*.log
+
+wordpress/*.zip
+wordpress/aac-member-portal 2/
+Member Portal.zip
+
+android/.gradle/
+android/local.properties
+ios/App/App/public/
+
+.env.local
+.env.*.local
